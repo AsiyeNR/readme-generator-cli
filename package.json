@@ -1,0 +1,12 @@
+{
+  "name": "readme-generator-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "readme-gen": "./index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^0.1.2",
+    "dotenv": "^16.4.5"
+  }
+}
